@@ -1,0 +1,7 @@
+trait_name parkinson
+population EUR
+num_causal 100
+chip_heritability .22
+phi .042
+separator "	"
+ss_file_name GCST009325.tsv

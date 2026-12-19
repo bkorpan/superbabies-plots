@@ -1,0 +1,7 @@
+trait_name t2d
+population EUR
+num_causal 1000
+chip_heritability .2
+phi .095
+separator " "
+ss_file_name Xue_et_al_T2D_META_Nat_Commun_2018

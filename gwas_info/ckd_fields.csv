@@ -1,0 +1,9 @@
+rsid RSID
+chr Chr
+pos Pos_b37
+ea Allele1
+oa Allele2
+eaf Freq1
+beta Effect
+se StdErr
+p_value P-value

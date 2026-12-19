@@ -1,0 +1,8 @@
+trait_name IQ
+population EUR
+num_samples 269867
+num_causal 20000
+chip_heritability .19
+binary False
+separator "	"
+ss_file_name SavageJansen_2018_intelligence_metaanalysis.txt

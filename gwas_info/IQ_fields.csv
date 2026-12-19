@@ -1,0 +1,9 @@
+rsid SNP
+chr CHR
+pos POS
+ea A1
+oa A2
+beta stdBeta
+se SE
+p_value P
+N_eff N_analyzed

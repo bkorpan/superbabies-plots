@@ -1,0 +1,7 @@
+trait_name colon_cancer
+population EUR
+num_causal 1000
+chip_heritability .1
+phi .016
+separator "	"
+ss_file_name GCST90428118.tsv

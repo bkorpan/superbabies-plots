@@ -1,0 +1,8 @@
+chr chromosome
+pos base_pair_location
+ea effect_allele
+oa other_allele
+eaf effect_allele_frequency
+beta beta
+se standard_error
+p_value p_value

@@ -1,0 +1,7 @@
+trait_name alzheimer
+population EUR
+num_causal 1000
+chip_heritability .5
+phi .215
+separator "	"
+ss_file_name GCST90012877_buildGRCh37.tsv

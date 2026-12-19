@@ -1,0 +1,7 @@
+trait_name ckd
+population EUR
+num_causal 1000
+chip_heritability .3
+phi .1
+separator " "
+ss_file_name CKD_overall_ALL_JW_20180223_nstud30.dbgap.txt

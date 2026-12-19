@@ -1,0 +1,7 @@
+trait_name osteoarthritis
+population EUR
+num_causal 1000
+chip_heritability .3
+phi .265
+separator ","
+ss_file_name GCST90134288_buildGRCh37.csv

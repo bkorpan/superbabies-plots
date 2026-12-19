@@ -1,0 +1,7 @@
+trait_name stroke
+population EUR
+num_causal 1000
+chip_heritability .2
+phi .091
+separator " "
+ss_file_name MEGASTROKE.1.AS.EUR.out

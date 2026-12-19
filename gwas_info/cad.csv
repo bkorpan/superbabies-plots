@@ -1,0 +1,7 @@
+trait_name cad
+population EUR
+num_causal 1000
+chip_heritability .2
+phi 0.156
+separator "	"
+ss_file_name GCST90132314_buildGRCh37.tsv

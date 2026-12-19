@@ -1,0 +1,7 @@
+.env/
+.venv/
+__pycache__/
+working_dir/
+output_dir/
+*.log
+hail-*.log

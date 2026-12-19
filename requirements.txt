@@ -1,0 +1,10 @@
+# Python dependencies (Java 11 is also required; see environment.yml / README.md)
+hail==0.2.139
+numpy==2.5.3
+pandas==2.3.3
+scipy==1.18.1
+matplotlib==3.11.2
+imageio==2.37.4
+liftover==1.4.1
+requests==2.34.2
+threadpoolctl==3.6.0

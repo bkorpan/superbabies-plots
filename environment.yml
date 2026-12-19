@@ -1,0 +1,12 @@
+# conda env create -f environment.yml -p ./.env
+# conda activate ./.env
+name: superbabies-plots
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - openjdk=11        # hail 0.2.x / Spark 3.5 are built and tested against Java 11
+  - pip
+  - pip:
+      - -r requirements.txt

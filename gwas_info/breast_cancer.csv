@@ -1,0 +1,7 @@
+trait_name breast_cancer
+population EUR
+num_causal 1000
+chip_heritability .22
+phi .547
+separator "	"
+ss_file_name 29059683-GCST004988-EFO_0000305-build37.f.tsv
